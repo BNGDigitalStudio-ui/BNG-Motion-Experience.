@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BNG Digital Studio | Websites, Apps & Digital Solutions</title>
+<meta name="description" content="BNG Digital Studio builds modern websites, web applications and digital solutions for businesses in Polokwane and across South Africa.">
+<meta name="theme-color" content="#08090d">
+<meta property="og:title" content="BNG Digital Studio | Websites, Apps & Digital Solutions">
+<meta property="og:description" content="Modern websites, web applications and digital solutions from Polokwane, South Africa.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090d'/%3E%3Ctext x='32' y='42' font-size='28' font-weight='800' text-anchor='middle' fill='%23d6ad60' font-family='Arial'%3EB.%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090d;--s1:#0e1017;--s2:#151823;--gold:#d6ad60;--gold2:#f2d49a;--w:#f6f4ef;--mut:#a1a5b2;--bd:rgba(255,255,255,.09);color-scheme:dark;
+--f:'Sora',Arial,Helvetica,sans-serif;--m:'JetBrains Mono',ui-monospace,Consolas,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--w);font-family:var(--f);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.c{width:min(1150px,90%);margin:auto}
+.gold{color:var(--gold)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:1100}
+/* nav */
+header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(8,9,13,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--bd);padding-top:env(safe-area-inset-top,0px)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:24px;font-weight:800;letter-spacing:2px}.logo span{color:var(--gold)}
+.links{display:flex;align-items:center;gap:28px}
+.links a{font-size:13px;color:var(--mut);transition:color .25s}.links a:hover{color:var(--gold)}
+.links .btn{color:#111;padding:9px 18px}.links .btn:hover{color:#111}
+.mb{display:none;border:1px solid var(--bd);background:var(--s1);color:#fff;padding:8px 13px;border-radius:8px;cursor:pointer;font-size:16px}
+.btn{display:inline-block;padding:14px 26px;border-radius:8px;font:600 13px var(--f);border:1px solid var(--gold);cursor:pointer;transition:.3s}
+.bp{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111;box-shadow:0 8px 30px rgba(214,173,96,.22)}
+.bp:hover{transform:translateY(-3px);box-shadow:0 12px 38px rgba(214,173,96,.4)}
+.bo{color:var(--gold);background:transparent}.bo:hover{background:var(--gold);color:#111}
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;overflow:hidden;background:radial-gradient(ellipse at 85% 25%,rgba(214,173,96,.15),transparent 45%),radial-gradient(ellipse at 5% 90%,rgba(80,90,160,.16),transparent 45%),var(--bg)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .c{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(214,173,96,.35);background:rgba(214,173,96,.07);color:var(--gold2);padding:6px 14px;border-radius:30px;font:12px var(--m);margin-bottom:24px}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.05;letter-spacing:-2.5px;font-weight:800;margin-bottom:22px}
+.grad{background:linear-gradient(100deg,var(--gold),var(--gold2) 50%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);max-width:540px;font-size:16px;margin-bottom:12px}
+.typed{font:600 15px var(--m);color:var(--gold2);min-height:28px;margin-bottom:28px}
+.typed::after{content:"▌";animation:blink 1s steps(1) infinite;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+/* code window */
+.win{background:rgba(14,16,23,.92);border:1px solid var(--bd);border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(214,173,96,.1);overflow:hidden;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.wh{display:flex;align-items:center;gap:7px;padding:12px 15px;background:var(--s2);border-bottom:1px solid var(--bd)}
+.wh i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.wh i:nth-child(2){background:#febc2e}.wh i:nth-child(3){background:#28c840}
+.wh span{margin-left:10px;font:11px var(--m);color:var(--mut)}
+.win pre{padding:20px;font:12.5px/1.8 var(--m);color:#c9cdd8;overflow-x:auto;white-space:pre}
+.k{color:#c792ea}.s{color:#9ece6a}.f{color:var(--gold2)}.cm{color:#5c6370}
+/* stats */
+.stats{background:var(--s1);border-block:1px solid var(--bd);padding:38px 0}
+.stats .c{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font-size:38px;font-weight:800;color:var(--gold)}
+.stats span{font-size:12px;color:var(--mut)}
+/* marquee */
+.mq{overflow:hidden;padding:26px 0;border-bottom:1px solid var(--bd);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mt{display:flex;gap:14px;width:max-content;animation:scroll 32s linear infinite}
+.mt span{font:13px var(--m);color:var(--mut);border:1px solid var(--bd);background:var(--s1);padding:9px 20px;border-radius:30px;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:100px 0;scroll-margin-top:72px}
+.alt{background:#0b0d13}
+.sh{margin-bottom:46px;max-width:680px}
+.ey{display:block;color:var(--gold);font:600 12px var(--m);margin-bottom:12px}
+.sh h2{font-size:clamp(28px,4.6vw,44px);line-height:1.15;letter-spacing:-1px;margin-bottom:14px}
+.sh p{color:var(--mut);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{position:relative;background:var(--s1);border:1px solid var(--bd);border-radius:14px;padding:30px;transition:.35s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--x,50%) var(--y,0%),rgba(214,173,96,.14),transparent 55%);opacity:0;transition:opacity .3s}
+.card:hover{border-color:rgba(214,173,96,.6);transform:translateY(-6px)}.card:hover::before{opacity:1}
+.card>*{position:relative}
+.ic{width:52px;height:52px;border-radius:12px;background:rgba(214,173,96,.1);border:1px solid rgba(214,173,96,.25);display:grid;place-items:center;margin-bottom:20px}
+.ic svg{width:26px;height:26px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:18px;margin-bottom:10px}
+.card p{color:var(--mut);font-size:13.5px}
+/* about */
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.panel{border:1px solid var(--bd);border-radius:16px;padding:34px;background:linear-gradient(145deg,rgba(214,173,96,.1),transparent),var(--s1)}
+.panel h4{font:600 12px var(--m);color:var(--gold);margin-bottom:20px}
+.sk{margin-bottom:16px}.sk div{display:flex;justify-content:space-between;font:12px var(--m);color:var(--mut);margin-bottom:6px}
+.tr{height:6px;border-radius:6px;background:#1d2130;overflow:hidden}
+.tr i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.ac h2{font-size:clamp(28px,4vw,38px);line-height:1.2;margin-bottom:18px;letter-spacing:-1px}
+.ac p{color:var(--mut);font-size:14.5px;margin-bottom:16px}
+.pts{list-style:none;margin:20px 0 28px}.pts li{padding-left:28px;position:relative;color:var(--w);font-size:14px;margin-bottom:9px}
+.pts li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+/* process */
+.step{counter-increment:st}
+.step .n{font:800 34px var(--m);color:var(--gold);margin-bottom:12px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+/* projects */
+.vis{height:190px;position:relative;overflow:hidden;background:radial-gradient(circle at 30% 20%,rgba(214,173,96,.22),transparent 60%),#12141d;border-bottom:1px solid var(--bd);padding:18px}
+.br{height:100%;border:1px solid var(--bd);border-radius:8px;background:#0a0b10;overflow:hidden;transition:transform .5s}
+.vis{padding:0}.vis svg{width:100%;height:100%;display:block;transition:transform .6s}.card:hover .vis svg{transform:scale(1.06)}
+.br .t{display:flex;gap:5px;padding:7px 9px;background:var(--s2)}.br .t i{width:7px;height:7px;border-radius:50%;background:#3a3f52}
+.br .b{padding:12px;display:grid;gap:7px}.br .b u{display:block;height:8px;border-radius:4px;background:#1f2333}
+.br .b u:nth-child(1){width:55%;background:rgba(214,173,96,.5)}.br .b u:nth-child(3){width:80%}.br .b u:nth-child(4){width:40%}
+.pc{padding:0;display:flex;flex-direction:column}.pc .in{padding:24px}
+.tag{display:inline-block;border:1px solid rgba(214,173,96,.3);color:var(--gold);padding:4px 11px;border-radius:20px;font:10px var(--m)}
+.pc h3{margin:12px 0 8px}.pc p{margin-bottom:16px}
+.stk{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}.stk span{font:11px var(--m);color:var(--mut);background:#171a25;padding:3px 9px;border-radius:5px}
+/* faq */
+.fq{max-width:820px}
+details{background:var(--s1);border:1px solid var(--bd);border-radius:12px;margin-bottom:12px;transition:border-color .3s}
+details[open]{border-color:rgba(214,173,96,.5)}
+summary{cursor:pointer;padding:19px 24px;font-weight:600;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 24px 20px;color:var(--mut);font-size:14px}
+/* cta */
+.cta{text-align:center;background:radial-gradient(ellipse at center,rgba(214,173,96,.18),transparent 65%),var(--s1);border-block:1px solid var(--bd)}
+.cta h2{font-size:clamp(30px,5vw,50px);letter-spacing:-1.5px;margin-bottom:16px}.cta p{color:var(--mut);margin:0 auto 30px;max-width:520px}
+/* contact */
+.cg{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px}
+.cd{border-bottom:1px solid var(--bd);padding:15px 0}.cd strong{display:block;color:var(--gold);font:600 12px var(--m)}.cd span{color:var(--mut);font-size:14px}.cd a:hover{color:var(--gold)}
+.ci p{color:var(--mut);font-size:14px;margin:10px 0 18px}
+form{background:var(--s1);border:1px solid var(--bd);border-radius:14px;padding:30px}
+label{display:block;font:12px var(--m);color:var(--gold);margin-bottom:7px}
+input,select,textarea{width:100%;background:#090b10;border:1px solid var(--bd);border-radius:8px;padding:13px;color:#fff;margin-bottom:18px;font:14px var(--f);transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,173,96,.15)}
+textarea{min-height:120px;resize:vertical}select option{background:#101219}
+form button{width:100%}
+.note{font-size:11px;color:var(--mut);text-align:center;margin-top:12px}
+footer{background:#050609;border-top:1px solid var(--bd);padding:36px 0}
+.fc{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer p{color:var(--mut);font-size:12px}
+.wa{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:900;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;box-shadow:0 6px 25px rgba(0,0,0,.45);transition:transform .3s}
+.wa:hover{transform:scale(1.1)}.wa svg{width:28px;height:28px;fill:#fff}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.v{opacity:1;transform:none}
+#ld{position:fixed;inset:0;z-index:2000;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .7s,visibility .7s}
+#ld.done{opacity:0;visibility:hidden}
+#ld .lg{font-size:54px;font-weight:800;letter-spacing:6px}#ld .lg span{color:var(--gold)}
+#ld i{display:block;width:0;height:2px;margin-top:18px;background:linear-gradient(90deg,var(--gold),var(--gold2));animation:ldl 1.1s ease forwards}
+@keyframes ldl{to{width:170px}}
+#sp{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:0;transition:opacity .5s;background:radial-gradient(520px circle at var(--mx,50%) var(--my,30%),rgba(214,173,96,.09),transparent 60%)}
+.win{translate:var(--tx,0) var(--ty,0);transition:translate .4s ease-out}
+.links a:not(.btn).on{color:var(--gold)}
+.w{display:inline-block;opacity:0;transform:translateY(.7em);transition:opacity .7s,transform .7s;transition-delay:calc(var(--i)*70ms)}
+.v .w{opacity:1;transform:none}
+.card{transform-style:preserve-3d;will-change:transform}
+@media(max-width:900px){.hero .c,.ag,.cg{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.win{max-width:520px}}
+@media(max-width:800px){.mb{display:block}.links{display:none;position:absolute;top:100%;left:0;width:100%;background:#0e1017;padding:24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--bd)}.links.open{display:flex}.grid{grid-template-columns:repeat(2,1fr)}.stats .c{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){section{padding:72px 0}.grid,.steps{grid-template-columns:1fr}h1{letter-spacing:-1.5px}.win pre{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.w{opacity:1;transform:none}#ld{display:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="ld" aria-hidden="true"><div class="lg">BNG<span>.</span></div><i></i></div>
+<div id="sp" aria-hidden="true"></div>
+<div id="bar"></div>
+<header>
+<div class="c nav">
+<a href="#home" class="logo">BNG<span>.</span></a>
+<button class="mb" id="mb" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="links" id="nl">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#process">Process</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQ</a>
+<a href="#contact" class="btn bp">Hire me</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="c">
+<div class="rv">
+<span class="badge"><i class="dot"></i>Available for new projects</span>
+<h1>I build <span class="grad">digital experiences</span> that work.</h1>
+<p class="lead">BNG Digital Studio designs and develops modern websites, web applications and digital solutions for businesses in Polokwane and across South Africa.</p>
+<div class="typed" id="typed" aria-live="off"></div>
+<div class="acts">
+<a href="#contact" class="btn bp">Start your project →</a>
+<a href="#portfolio" class="btn bo">See my work</a>
+</div>
+</div>
+<div class="win rv" aria-hidden="true">
+<div class="wh"><i></i><i></i><i></i><span>studio.js</span></div>
+<pre><span class="cm">// BNG Digital Studio</span>
+<span class="k">const</span> <span class="f">developer</span> = {
+  studio: <span class="s">"BNG Digital Studio"</span>,
+  base:   <span class="s">"Polokwane, Limpopo"</span>,
+  builds: [<span class="s">"websites"</span>, <span class="s">"web apps"</span>,
+           <span class="s">"UI/UX"</span>, <span class="s">"prototypes"</span>],
+  mobileFirst: <span class="k">true</span>,
+  available:   <span class="k">true</span>
+};
+
+<span class="k">function</span> <span class="f">startProject</span>(idea) {
+  <span class="k">return</span> <span class="f">design</span>(idea)
+    .<span class="f">build</span>().<span class="f">launch</span>();
+}</pre>
+</div>
+</div>
+</section>
+
+<div class="stats"><div class="c">
+<div class="rv"><b data-n="3">0</b><span>Projects in my portfolio</span></div>
+<div class="rv"><b data-n="6">0</b><span>Services offered</span></div>
+<div class="rv"><b data-n="100" data-s="%">0</b><span>Mobile-friendly builds</span></div>
+<div class="rv"><b>1 tap</b><span>to reach me on WhatsApp</span></div>
+</div></div>
+
+<div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
+
+<section id="services">
+<div class="c">
+<div class="sh rv"><span class="ey">// services</span><h2>Everything your business needs to get online.</h2><p>From a first website to a custom web application, each project is built around what your customers actually need.</p></div>
+<div class="grid" id="sg"></div>
+</div>
+</section>
+
+<section id="about" class="alt">
+<div class="c ag">
+<div class="panel rv">
+<h4>// what I work with</h4>
+<div class="sk"><div><span>HTML &amp; CSS</span><span>95%</span></div><div class="tr"><i data-w="95"></i></div></div>
+<div class="sk"><div><span>JavaScript</span><span>88%</span></div><div class="tr"><i data-w="88"></i></div></div>
+<div class="sk"><div><span>Responsive design</span><span>93%</span></div><div class="tr"><i data-w="93"></i></div></div>
+<div class="sk"><div><span>UI / UX design</span><span>85%</span></div><div class="tr"><i data-w="85"></i></div></div>
+<div class="sk"><div><span>Web app development</span><span>82%</span></div><div class="tr"><i data-w="82"></i></div></div>
+</div>
+<div class="ac rv">
+<span class="ey">// about the studio</span>
+<h2>Ideas deserve to become reality.</h2>
+<p>BNG Digital Studio is a development studio based in Polokwane, Limpopo. I build websites, applications and interface concepts that are practical, fast and easy to use.</p>
+<p>Whether you are starting a business or improving your online presence, you work directly with the developer who builds your project.</p>
+<ul class="pts"><li>Direct communication, no middlemen</li><li>Designed for phones first, then desktops</li><li>Clean, fast and maintainable code</li><li>Support after launch</li></ul>
+<a href="#contact" class="btn bo">Work with me</a>
+</div>
+</div>
+</section>
+
+<section id="process">
+<div class="c">
+<div class="sh rv"><span class="ey">// process</span><h2>From idea to launch in four steps.</h2><p>A clear, simple process so you always know what happens next.</p></div>
+<div class="steps">
+<div class="card step rv"><div class="n">01</div><h3>Discovery</h3><p>We talk through your business, goals and what the website must achieve.</p></div>
+<div class="card step rv"><div class="n">02</div><h3>Design</h3><p>I plan the structure and create the look and feel for you to approve.</p></div>
+<div class="card step rv"><div class="n">03</div><h3>Development</h3><p>Your project is built, tested on real devices and refined.</p></div>
+<div class="card step rv"><div class="n">04</div><h3>Launch</h3><p>We review together, make agreed changes and go live.</p></div>
+</div>
+</div>
+</section>
+
+<section id="portfolio" class="alt">
+<div class="c">
+<div class="sh rv"><span class="ey">// selected work</span><h2>Projects I’ve built.</h2><p>Live projects and concepts from BNG Digital Studio.</p></div>
+<div class="grid">
+<article class="card pc rv"><div class="vis"><svg viewBox="0 0 360 190" preserveAspectRatio="xMidYMid slice" role="img" aria-label="RitualOS dashboard preview"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d49a"/><stop offset="1" stop-color="#d6ad60"/></linearGradient></defs><rect width="360" height="190" fill="#0b0d14"/><rect x="0" y="0" width="56" height="190" fill="#10131c"/><circle cx="28" cy="26" r="9" fill="url(#g1)"/><rect x="14" y="54" width="28" height="6" rx="3" fill="#d6ad60"/><rect x="14" y="72" width="28" height="6" rx="3" fill="#242838"/><rect x="14" y="90" width="28" height="6" rx="3" fill="#242838"/><rect x="14" y="108" width="28" height="6" rx="3" fill="#242838"/><text x="72" y="28" fill="#f6f4ef" font-family="Arial" font-size="13" font-weight="700">Today’s Rituals</text><rect x="72" y="40" width="90" height="58" rx="9" fill="#141824" stroke="#242838"/><circle cx="117" cy="69" r="20" fill="none" stroke="#242838" stroke-width="6"/><circle cx="117" cy="69" r="20" fill="none" stroke="url(#g1)" stroke-width="6" stroke-linecap="round" stroke-dasharray="95 126" transform="rotate(-90 117 69)"/><text x="117" y="73" fill="#f2d49a" font-family="Arial" font-size="11" font-weight="700" text-anchor="middle">75%</text><rect x="172" y="40" width="170" height="58" rx="9" fill="#141824" stroke="#242838"/><g fill="url(#g1)"><rect x="186" y="72" width="14" height="18" rx="3"/><rect x="208" y="62" width="14" height="28" rx="3"/><rect x="230" y="68" width="14" height="22" rx="3"/><rect x="252" y="52" width="14" height="38" rx="3"/><rect x="274" y="58" width="14" height="32" rx="3"/><rect x="296" y="48" width="14" height="42" rx="3"/><rect x="318" y="60" width="14" height="30" rx="3"/></g><g><rect x="72" y="108" width="270" height="22" rx="7" fill="#141824"/><circle cx="85" cy="119" r="5" fill="#d6ad60"/><rect x="98" y="116" width="100" height="6" rx="3" fill="#3a3f52"/><rect x="72" y="136" width="270" height="22" rx="7" fill="#141824"/><circle cx="85" cy="147" r="5" fill="#d6ad60"/><rect x="98" y="144" width="130" height="6" rx="3" fill="#3a3f52"/><rect x="72" y="164" width="270" height="22" rx="7" fill="#141824"/><circle cx="85" cy="175" r="5" fill="none" stroke="#4a5068"/><rect x="98" y="172" width="80" height="6" rx="3" fill="#3a3f52"/></g></svg></div><div class="in"><span class="tag">WEB APPLICATION</span><h3>RitualOS</h3><p>A productivity dashboard with routines, deep-work sessions and progress tracking.</p><div class="stk"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="gold" href="https://ritualos.onrender.com/" target="_blank" rel="noopener">View live project →</a></div></article>
+<article class="card pc rv"><div class="vis"><svg viewBox="0 0 360 190" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Codex platform preview"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d49a"/><stop offset="1" stop-color="#d6ad60"/></linearGradient></defs><rect width="360" height="190" fill="#0b0d14"/><rect x="20" y="16" width="320" height="26" rx="13" fill="#141824" stroke="#242838"/><circle cx="36" cy="29" r="5" fill="none" stroke="#d6ad60" stroke-width="1.5"/><rect x="48" y="27" width="90" height="5" rx="2.500" fill="#3a3f52"/><g><rect x="20" y="54" width="96" height="120" rx="10" fill="#141824" stroke="#242838"/><path d="M68 70v32M68 70c-10-6-22-6-34-2v32c12-4 24-4 34 2M68 70c10-6 22-6 34-2v32c-12-4-24-4-34 2" fill="none" stroke="url(#g2)" stroke-width="2.500" stroke-linejoin="round"/><rect x="34" y="116" width="68" height="6" rx="3" fill="#d6ad60"/><rect x="34" y="130" width="50" height="5" rx="2.500" fill="#3a3f52"/><rect x="34" y="142" width="60" height="5" rx="2.500" fill="#3a3f52"/></g><g><rect x="126" y="54" width="100" height="56" rx="10" fill="#141824" stroke="#242838"/><rect x="138" y="66" width="46" height="6" rx="3" fill="#d6ad60"/><rect x="138" y="80" width="76" height="5" rx="2.500" fill="#3a3f52"/><rect x="138" y="91" width="60" height="5" rx="2.500" fill="#3a3f52"/><rect x="236" y="54" width="104" height="56" rx="10" fill="#141824" stroke="#242838"/><rect x="248" y="66" width="50" height="6" rx="3" fill="#d6ad60"/><rect x="248" y="80" width="80" height="5" rx="2.500" fill="#3a3f52"/><rect x="248" y="91" width="64" height="5" rx="2.500" fill="#3a3f52"/><rect x="126" y="118" width="214" height="56" rx="10" fill="#141824" stroke="#242838"/><rect x="138" y="130" width="70" height="6" rx="3" fill="#d6ad60"/><rect x="138" y="144" width="180" height="5" rx="2.500" fill="#3a3f52"/><rect x="138" y="155" width="140" height="5" rx="2.500" fill="#3a3f52"/></g></svg></div><div class="in"><span class="tag">WEB PLATFORM</span><h3>The Codex</h3><p>A knowledge platform built around learning and well-organised content.</p><div class="stk"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="gold" href="https://bngdigitalstudio-ui.github.io/The-Codex/" target="_blank" rel="noopener">View live project →</a></div></article>
+<article class="card pc rv"><div class="vis"><svg viewBox="0 0 360 190" preserveAspectRatio="xMidYMid slice" role="img" aria-label="VEYLITH security concept preview"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2d49a"/><stop offset="1" stop-color="#d6ad60"/></linearGradient><radialGradient id="g3r"><stop offset="0" stop-color="#d6ad60" stop-opacity=".35"/><stop offset="1" stop-color="#d6ad60" stop-opacity="0"/></radialGradient></defs><rect width="360" height="190" fill="#0b0d14"/><circle cx="110" cy="95" r="90" fill="url(#g3r)"/><circle cx="110" cy="95" r="70" fill="none" stroke="#d6ad60" stroke-opacity=".2" stroke-dasharray="4 6"/><circle cx="110" cy="95" r="52" fill="none" stroke="#d6ad60" stroke-opacity=".35"/><path d="M110 52l32 12v26c0 22-14 38-32 46-18-8-32-24-32-46V64z" fill="#141824" stroke="url(#g3)" stroke-width="3" stroke-linejoin="round"/><rect x="98" y="90" width="24" height="20" rx="4" fill="url(#g3)"/><path d="M102 90v-6a8 8 0 0 1 16 0v6" fill="none" stroke="url(#g3)" stroke-width="3"/><g><rect x="210" y="42" width="130" height="30" rx="8" fill="#141824" stroke="#242838"/><circle cx="226" cy="57" r="5" fill="#3ddc84"/><rect x="240" y="54" width="70" height="6" rx="3" fill="#3a3f52"/><rect x="210" y="80" width="130" height="30" rx="8" fill="#141824" stroke="#242838"/><circle cx="226" cy="95" r="5" fill="#3ddc84"/><rect x="240" y="92" width="54" height="6" rx="3" fill="#3a3f52"/><rect x="210" y="118" width="130" height="30" rx="8" fill="#141824" stroke="#242838"/><circle cx="226" cy="133" r="5" fill="#d6ad60"/><rect x="240" y="130" width="80" height="6" rx="3" fill="#3a3f52"/></g></svg></div><div class="in"><span class="tag">SECURITY CONCEPT</span><h3>VEYLITH</h3><p>An experimental device-security interface exploring digital protection features.</p><div class="stk"><span>UI concept</span><span>Prototype</span></div><span class="gold">In development</span></div></article>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="c fq">
+<div class="sh rv"><span class="ey">// faq</span><h2>Questions clients ask.</h2></div>
+<details class="rv"><summary>How long does a website take?</summary><p>A simple business website usually takes a few days to a couple of weeks, depending on pages and content. I’ll give you a timeline after we talk.</p></details>
+<details class="rv"><summary>Will my site work on phones?</summary><p>Yes. Every site I build is designed for mobile first and tested on different screen sizes.</p></details>
+<details class="rv"><summary>What do you need from me to start?</summary><p>Your business name, what you offer, contact details, and any logo or photos you have. If you don’t have them yet, we can work something out.</p></details>
+<details class="rv"><summary>Can you update my site after launch?</summary><p>Yes. I offer maintenance, updates and technical help so your website keeps working.</p></details>
+<details class="rv"><summary>How do I get a quote?</summary><p>Send your enquiry through the form below or message me on WhatsApp, and I’ll reply with next steps.</p></details>
+</div>
+</section>
+
+<section class="cta">
+<div class="c rv"><h2>Your next idea starts here.</h2><p>Need a website or have an app idea? Tell me about it and let’s build it.</p><a href="#contact" class="btn bp">Discuss your project →</a></div>
+</section>
+
+<section id="contact">
+<div class="c">
+<div class="sh rv"><span class="ey">// contact</span><h2>Let’s talk about your project.</h2><p>Tell me what you want to build and I’ll get back to you.</p></div>
+<div class="cg">
+<div class="ci rv">
+<h3>Contact BNG Digital Studio</h3>
+<p>Questions or ready to start? Reach out below.</p>
+<div class="cd"><strong>LOCATION</strong><span>Polokwane, Limpopo, South Africa</span></div>
+<div class="cd"><strong>WHATSAPP</strong><span><a href="https://wa.me/27611887934" target="_blank" rel="noopener">061 188 7934: chat with me</a></span></div>
+<div class="cd"><strong>EMAIL</strong><span><a href="mailto:bngdigitalstudio55@gmail.com">bngdigitalstudio55@gmail.com</a></span></div>
+<div class="cd"><strong>BUSINESS</strong><span>BNG Digital Studio</span></div>
+</div>
+<form id="cf" class="rv">
+<label for="name">Your name</label><input id="name" placeholder="Enter your name" required autocomplete="name">
+<label for="business">Business name</label><input id="business" placeholder="Your business name">
+<label for="email">Email address</label><input type="email" id="email" placeholder="you@example.com" required autocomplete="email">
+<label for="service">What do you need?</label>
+<select id="service" required><option value="">Select a service</option><option>Business Website</option><option>E-commerce Website</option><option>Application Development</option><option>UI / UX Design</option><option>Website Maintenance</option><option>Other</option></select>
+<label for="message">Tell me about your project</label><textarea id="message" placeholder="Describe your idea..." required></textarea>
+<button type="submit" class="btn bp">Send enquiry via WhatsApp →</button>
+<p class="note">Opens WhatsApp with your message ready to send.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="c fc"><div class="logo">BNG<span>.</span></div><p>© <span id="yr"></span> BNG Digital Studio. All rights reserved.</p><a href="#home" class="gold">Back to top ↑</a></div></footer>
+
+<a href="https://wa.me/27611887934" class="wa" target="_blank" rel="noopener" aria-label="Chat with BNG Digital Studio on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.500-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.200c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.200.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.300z"/></svg></a>
+
+<script>
+const WA="27611887934";
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+// services
+const ic={web:'<path d="M3 5h18v14H3zM3 9h18M7 7h.01"/>',app:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/>',ux:'<path d="M12 20l9-9-4-4-9 9-1 5zM14 6l4 4"/>',biz:'<path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"/>',pro:'<path d="M12 2l9 5v10l-9 5-9-5V7zM12 12l9-5M12 12v10M12 12L3 7"/>',fix:'<path d="M14.700 6.300a4 4 0 0 0-5.400 5.400L3 18l3 3 6.300-6.300a4 4 0 0 0 5.400-5.400l-2.500 2.500-2.500-.5-.5-2.500z"/>'};
+[["web","Website Development","Fast, responsive websites that showcase your business, services and brand."],["app","Application Development","Custom web applications and software experiences built around real needs."],["ux","UI / UX Design","Clean interfaces and thoughtful experiences that make products easy to use."],["biz","Business Websites","A professional online presence with services, contact details and enquiries."],["pro","Digital Prototypes","Interactive prototypes that show how your product will look and work."],["fix","Website Maintenance","Updates, fixes and technical help to keep your site running well."]]
+.forEach(([k,t,d])=>$("#sg").insertAdjacentHTML("beforeend",`<article class="card rv"><div class="ic"><svg viewBox="0 0 24 24">${ic[k]}</svg></div><h3>${t}</h3><p>${d}</p></article>`));
+// marquee
+const tech=["HTML5","CSS3","JavaScript","Responsive Design","UI / UX","Web Apps","Prototyping","SEO Basics","WhatsApp Integration","Git & GitHub","Performance","Accessibility"];
+$("#mt").innerHTML=[...tech,...tech].map(t=>`<span>${t}</span>`).join("");
+// menu
+const mb=$("#mb"),nl=$("#nl");
+mb.onclick=()=>{const o=nl.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"✕":"☰"};
+$$(".links a").forEach(a=>a.onclick=()=>{nl.classList.remove("open");mb.textContent="☰";mb.setAttribute("aria-expanded","false")});
+$("#yr").textContent=new Date().getFullYear();
+// progress bar
+addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+// reveal + counters + skill bars
+const cnt=el=>{const n=+el.dataset.n,s=el.dataset.s||"";let i=0;const t=setInterval(()=>{i+=Math.max(1,Math.ceil(n/40));if(i>=n){i=n;clearInterval(t)}el.textContent=i+s},30)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const x=e.target;x.classList.add("v");x.querySelectorAll("[data-n]").forEach(cnt);x.querySelectorAll("[data-w]").forEach(b=>b.style.width=b.dataset.w+"%");if(x.dataset.n)cnt(x);io.unobserve(x)}),{threshold:.12});
+$$(".rv").forEach(e=>io.observe(e));
+// card glow follows cursor
+$$(".card").forEach(c=>c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();c.style.setProperty("--x",(e.clientX-r.left)+"px");c.style.setProperty("--y",(e.clientY-r.top)+"px")}));
+// typed text
+const words=["Websites for your business.","Web apps that solve problems.","Interfaces people enjoy using."];
+let wi=0,ci=0,del=false;const ty=$("#typed");
+(function tick(){const w=words[wi];ty.textContent=w.slice(0,ci);
+if(!del&&ci===w.length){del=true;return setTimeout(tick,1600)}
+if(del&&ci===0){del=false;wi=(wi+1)%words.length}
+ci+=del?-1:1;setTimeout(tick,del?28:60)})();
+// network canvas
+(function(){const cv=$("#net"),x=cv.getContext("2d");let W,H,P=[];
+const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;P=Array.from({length:Math.min(70,Math.floor(W/16))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
+function draw(){x.clearRect(0,0,W,H);
+if(window.mx!=null)P.forEach(p=>{const d=Math.hypot(p.x-window.mx,p.y-window.my);if(d<170){x.strokeStyle=`rgba(242,212,154,${.5*(1-d/170)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(window.mx,window.my);x.stroke();if(!rm){p.x+=(window.mx-p.x)*.006;p.y+=(window.my-p.y)*.006}}});
+P.forEach((p,i)=>{if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+x.fillStyle="rgba(214,173,96,.8)";x.beginPath();x.arc(p.x,p.y,1.6,0,6.3);x.fill();
+for(let j=i+1;j<P.length;j++){const q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){x.strokeStyle=`rgba(214,173,96,${.18*(1-d/130)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});
+if(!rm)requestAnimationFrame(draw)}
+size();draw();addEventListener("resize",()=>{size();if(rm)draw()})})();
+// ===== IMMERSIVE LAYER =====
+const fine=matchMedia("(pointer:fine)").matches,calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const ld=$("#ld");setTimeout(()=>ld.classList.add("done"),calm?0:1300);
+$$(".sh h2,.cta h2,.ac h2").forEach(h=>{let i=0;h.innerHTML=h.textContent.split(" ").map(w=>`<span class="w" style="--i:${i++}">${w}</span>`).join(" ")});
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$(".links a:not(.btn)").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+$$("section[id]").forEach(s=>spy.observe(s));
+if(fine&&!calm){
+const sp=$("#sp"),hero=$(".hero"),cv2=$("#net"),win=$(".win");
+addEventListener("pointermove",e=>{sp.style.opacity=1;sp.style.setProperty("--mx",e.clientX+"px");sp.style.setProperty("--my",e.clientY+"px")});
+hero.addEventListener("pointermove",e=>{const r=cv2.getBoundingClientRect();window.mx=e.clientX-r.left;window.my=e.clientY-r.top;const nx=e.clientX/innerWidth-.5,ny=e.clientY/innerHeight-.5;win.style.setProperty("--tx",nx*-26+"px");win.style.setProperty("--ty",ny*-18+"px")});
+hero.addEventListener("pointerleave",()=>{window.mx=null;win.style.setProperty("--tx","0px");win.style.setProperty("--ty","0px")});
+$$(".card").forEach(c=>{c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${py*-7}deg) rotateY(${px*9}deg) translateY(-6px)`});c.addEventListener("pointerleave",()=>c.style.transform="")});
+$$(".btn").forEach(b=>{b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.translate=`${(e.clientX-r.left-r.width/2)*.22}px ${(e.clientY-r.top-r.height/2)*.35}px`});b.addEventListener("pointerleave",()=>b.style.translate="")});
+}
+addEventListener("scroll",()=>{if(calm)return;const y=scrollY,h=$(".hero .c");if(y<innerHeight){h.style.opacity=1-y/innerHeight*.9;h.style.transform=`translateY(${y*.18}px)`}},{passive:true});
+// form
+$("#cf").addEventListener("submit",e=>{e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();
+const t=`BNG DIGITAL STUDIO - NEW PROJECT ENQUIRY\n\nName: ${v("name")}\nBusiness: ${v("business")||"Not provided"}\nEmail: ${v("email")}\nService: ${v("service")}\n\nProject details:\n${v("message")}`;
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank")});
+</script>
+</body>
+</html>
